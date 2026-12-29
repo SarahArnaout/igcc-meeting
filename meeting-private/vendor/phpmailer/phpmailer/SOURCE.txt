@@ -1,9 +1,0 @@
-PHPMailer 7.5.0 — official source from https://github.com/PHPMailer/PHPMailer/tree/v7.5.0
-Bundled unmodified PHP source files: src/PHPMailer.php, src/SMTP.php, src/Exception.php.
-License: LGPL 2.1; see LICENSE. Password-based SMTP, not OAuth, is used.
-Git blob SHA-1 verified during packaging:
-src/PHPMailer.php 0d620dce09b8b7921ff7b1afa971468d841c9b51
-src/SMTP.php 37547ba303b9cea61c04549d030fd0bd9960545c
-src/Exception.php 09c1a2cfefaa986c846b41743e856c945beff3cd
-LICENSE f166cc57b2783565bc48e8999103c572fca4c0e4
-composer.json 2e2798fb7b77e82760feb763c5b3e6d14286cf40
