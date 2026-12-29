@@ -2,7 +2,7 @@
 
 return [
     'host' => 'localhost',
-    'name' => 'u181733893_meeting',
-    'user' => 'u181733893_meeting',
-    'password' => 'Meet-2002'
+    'name' => 'x-x-x-x',
+    'user' => 'x-x-x-x',
+    'password' => 'x-x-x-x'
 ];
